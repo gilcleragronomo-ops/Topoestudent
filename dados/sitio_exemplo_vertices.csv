@@ -1,0 +1,9 @@
+codigo,tipo_vertice,tipo_limite,descricao,latitude,longitude,altitude_elipsoidal_m,sigma_lat_m,sigma_lon_m,sigma_h_m
+EXM-M-0001,M,artificial,cerca,-14.181066028,-55.962106876,308.953,0.024,0.024,0.057
+EXM-M-0002,M,artificial,cerca,-14.180490584,-55.954511397,308.821,0.021,0.025,0.049
+EXM-M-0003,M,artificial,cerca,-14.183735802,-55.952365324,314.267,0.025,0.027,0.054
+EXM-P-0004,P,natural,margem do córrego,-14.185726296,-55.952726829,314.008,0.292,0.244,0.592
+EXM-P-0005,P,natural,margem do córrego,-14.186550041,-55.955039598,308.886,0.324,0.273,0.648
+EXM-P-0006,P,natural,margem do córrego,-14.186290132,-55.957635325,313.481,0.305,0.239,0.490
+EXM-V-0007,V,inacessível,brejo,-14.186933024,-55.959948945,315.839,2.041,1.936,4.199
+EXM-M-0008,M,artificial,cerca,-14.184683780,-55.962461063,312.109,0.019,0.022,0.049
