@@ -9,7 +9,7 @@ Texto completo: https://creativecommons.org/licenses/by/4.0/legalcode.pt
 Em resumo, você pode compartilhar e adaptar o material para qualquer fim,
 inclusive comercial, desde que:
 
-- dê o crédito: "Topoestudent, de [seu nome], CC BY 4.0";
+- dê o crédito: "Topoestudent, de Gilcler, CC BY 4.0";
 - indique o link do repositório;
 - diga se fez alterações.
 

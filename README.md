@@ -83,4 +83,4 @@ Veja [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Autor
 
-[seu nome], [formação]. Contato: [seu e-mail ou perfil].
+Gilcler.
